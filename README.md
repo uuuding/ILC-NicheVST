@@ -1,5 +1,4 @@
-# Primary lesion spatial niche encoding lymph node metastasis tendency in invasive lobular carcinoma: a clinically deployable H&E-based virtual spatial transcriptome framework
-
+# ILC-NicheVST
 This repository contains reproducible analysis code for the study **Primary lesion spatial niche encoding lymph node metastasis tendency in invasive lobular carcinoma: a clinically deployable H&E-based virtual spatial transcriptome framework**.
 
 The code converts H&E whole-slide images into cell-level spatial tables, constructs virtual spatial microenvironment features, mines lymph-node metastasis-associated spatial niches, validates selected niches against public spatial transcriptomics data, and evaluates slide-level metastasis prediction features.
