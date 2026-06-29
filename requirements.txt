@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+tqdm
+opencv-python
+cellpose
+torch
+torchvision
+openslide-python
+tifffile
